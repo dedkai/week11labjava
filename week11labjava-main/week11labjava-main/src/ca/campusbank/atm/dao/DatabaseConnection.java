@@ -10,7 +10,7 @@ public final class DatabaseConnection {
             + "?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC";
 
     private static final String USER = "root";
-    private static final String PASSWORD = "1111";
+    private static final String PASSWORD = "1234";
 
     private DatabaseConnection() {}
 

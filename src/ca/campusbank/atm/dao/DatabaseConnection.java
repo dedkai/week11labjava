@@ -5,10 +5,12 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 
 public final class DatabaseConnection {
-    private static final String URL = ;
+    private static final String URL = 
+    "jdbc:mysql://localhost:3306/campus_atm_db"
+        + "?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC";
 
     private static final String USER = "root";
-    private static final String PASSWORD = "CHANGE_ME";
+    private static final String PASSWORD = "1234";
 
     private DatabaseConnection() {}
 
